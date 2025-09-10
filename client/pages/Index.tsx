@@ -24,33 +24,35 @@ import { useNavigate } from "react-router-dom";
 import Layout from "@/components/Layout";
 import { useTranslation } from "react-i18next";
 
+type StatChangeType = "positive" | "neutral" | "negative";
+
 const getStats = (t: any) => [
   {
     title: t('student.enrolledStudents'),
     value: "2,847",
     change: "+12%",
-    changeType: "positive" as const,
+    changeType: "positive" as StatChangeType,
     icon: Users,
   },
   {
     title: t('teacher.activeTeachers'),
     value: "156",
     change: "+3%",
-    changeType: "positive" as const,
+    changeType: "positive" as StatChangeType,
     icon: GraduationCap,
   },
   {
     title: t('common.programs'),
     value: "24",
     change: "0%",
-    changeType: "neutral" as const,
+    changeType: "neutral" as StatChangeType,
     icon: BookOpen,
   },
   {
     title: t('common.currentAcademicYear'),
     value: "2023-2024",
     change: t('common.semester2'),
-    changeType: "neutral" as const,
+    changeType: "neutral" as StatChangeType,
     icon: Calendar,
   },
 ];
